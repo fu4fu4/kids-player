@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 不把網址來源傳給 YouTube 以外的地方 -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>看影片</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 清單畫面：只有大縮圖，沒有搜尋、沒有推薦 -->
+  <main id="list-view">
+    <div id="grid" class="grid" role="list"></div>
+    <p id="message" class="message" hidden></p>
+  </main>
+
+  <!-- 播放畫面 -->
+  <section id="player-view" hidden aria-label="播放中">
+    <div id="player-box">
+      <div id="player"></div>
+    </div>
+
+    <!-- 透明玻璃：蓋住整個播放器，攔下所有點擊，
+         讓孩子點不到 YouTube 標誌、標題、片尾卡片 -->
+    <div id="shield" aria-hidden="true"></div>
+
+    <!-- 回清單按鈕（一直都在） -->
+    <button id="home-btn" class="round-btn home" aria-label="回到清單">🏠</button>
+
+    <!-- 暫停窗簾：完全不透明，蓋住 YouTube 暫停時的「更多影片」 -->
+    <div id="cover" hidden>
+      <img id="cover-thumb" alt="">
+      <div class="cover-buttons">
+        <button id="resume-btn" class="round-btn big" aria-label="繼續播放">▶</button>
+        <button id="cover-home-btn" class="round-btn big" aria-label="回到清單">🏠</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="player.js"></script>
+</body>
+</html>

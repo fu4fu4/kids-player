@@ -1,0 +1,11 @@
+{
+  "說明": "頻道白名單。channel_id 是 UC 開頭的頻道 ID；name 只是給家長看的備註名稱。",
+  "max_videos_per_channel": 20,
+  "channels": [
+    { "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw", "name": "小公視" },
+    { "channel_id": "UCsY4lIMwtQfmVPSqFiSbo0Q", "name": "小黑啤 BEELU" },
+    { "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ", "name": "YOYOTV" },
+    { "channel_id": "UCbHD6HX38bufVR1pF076Z0g", "name": "momokids親子台" },
+    { "channel_id": "UCypzlOdJyyOR2NhKv0o3zig", "name": "動物星球頻道 / Animal Planet Taiwan" }
+  ]
+}

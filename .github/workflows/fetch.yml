@@ -1,0 +1,56 @@
+# 每天自動抓白名單頻道的新影片，放進 docs/pending.json（待審核）
+name: 每日抓取新影片
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 每天 UTC 22:00 = 台灣時間早上 6:00
+  workflow_dispatch: {}     # 也可以在 GitHub 網頁的 Actions 分頁手動執行
+
+# 只給「改檔案」的權限，其他都不給
+permissions:
+  contents: write
+
+# 同一時間只跑一個，避免互相打架
+concurrency:
+  group: fetch-videos
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 取得專案檔案
+        uses: actions/checkout@v4
+
+      - name: 抓影片並存回（最多重試 3 次）
+        env:
+          # 在 GitHub 專案的 Settings → Secrets 設定；沒設定就自動改用 RSS 模式
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for i in 1 2 3; do
+            # 每次都從 GitHub 上最新的版本開始算，才不會蓋掉家長剛存的審核結果
+            # （這是在 GitHub 的臨時電腦上執行，不會影響你自己電腦的檔案）
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+
+            python3 scripts/fetch_videos.py
+
+            if [ -z "$(git status --porcelain -- docs/)" ]; then
+              echo "沒有新影片，不用存。"
+              exit 0
+            fi
+
+            git add docs/approved.json docs/pending.json docs/rejected.json
+            git commit -m "每日抓取：更新待審核影片"
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "已存回。"
+              exit 0
+            fi
+            echo "存回失敗（可能剛好有人也在存），10 秒後重試……"
+            sleep 10
+          done
+          exit 1

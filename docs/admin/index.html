@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 不讓搜尋引擎收錄審核頁 -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>影片審核</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>影片審核</h1>
+    <button id="settings-btn" class="icon-btn" aria-label="設定">⚙️</button>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="pending" role="tab">待審核 <span id="count-pending">0</span></button>
+    <button class="tab" data-tab="approved" role="tab">已核准 <span id="count-approved">0</span></button>
+  </nav>
+
+  <div class="toolbar">
+    <label>
+      頻道
+      <select id="channel-filter">
+        <option value="">全部</option>
+      </select>
+    </label>
+    <button id="reload-btn" class="text-btn">重新載入</button>
+  </div>
+
+  <p id="notice" class="notice" hidden></p>
+
+  <main id="cards" class="cards"></main>
+
+  <!-- 下方的「已選 N 支 → 儲存」列 -->
+  <div id="savebar" class="savebar" hidden>
+    <span id="savebar-text"></span>
+    <button id="discard-btn" class="text-btn">全部取消</button>
+    <button id="save-btn" class="primary-btn">儲存</button>
+  </div>
+
+  <!-- 影片預覽 -->
+  <dialog id="preview">
+    <div class="preview-box">
+      <iframe id="preview-frame" title="影片預覽" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+    <p id="preview-title" class="preview-title"></p>
+    <form method="dialog"><button class="primary-btn">關閉</button></form>
+  </dialog>
+
+  <!-- 設定 -->
+  <dialog id="settings">
+    <form id="settings-form" method="dialog">
+      <h2>設定</h2>
+
+      <label class="field">
+        GitHub 專案（帳號/專案名稱）
+        <input id="repo-input" type="text" placeholder="例如 yourname/kids-player" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </label>
+
+      <label class="field">
+        GitHub 權杖
+        <input id="token-input" type="password" placeholder="已設定時這裡會是空的，要換才需要貼" autocomplete="off">
+      </label>
+
+      <label class="check">
+        <input id="remember-input" type="checkbox" checked>
+        記住在這台裝置（不勾的話，關掉分頁就要重貼）
+      </label>
+
+      <p id="token-status" class="small"></p>
+
+      <details class="help">
+        <summary>權杖怎麼申請？</summary>
+        <ol>
+          <li>打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 建立權杖頁面</a>。</li>
+          <li>名稱隨意，例如「影片審核」；到期日建議選 90 天。</li>
+          <li>Repository access 選「Only select repositories」，只勾這個專案。</li>
+          <li>Permissions → Repository permissions → Contents 選「Read and write」。</li>
+          <li>按 Generate token，複製後貼到上面。</li>
+        </ol>
+        <p>手機遺失時，到 GitHub 的權杖頁面把它刪掉就失效了。</p>
+      </details>
+
+      <div class="dialog-buttons">
+        <button id="clear-token-btn" type="button" class="text-btn danger">清除權杖</button>
+        <button id="settings-cancel" type="button" class="text-btn">取消</button>
+        <button id="settings-save" value="save" class="primary-btn">儲存設定</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
