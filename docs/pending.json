@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-06T02:57:41+00:00",
+  "updated": "2026-12-07T02:59:22+00:00",
   "videos": [
+    {
+      "id": "RMyDn98A_l8",
+      "title": "💎全新一季【#祕密的偶像公主 Ring篇】中文片頭曲🎤 每週日早上9:30｜YOYOTV全台獨家首播",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-07T01:54:20+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/RMyDn98A_l8/hqdefault.jpg",
+      "fetched_at": "2026-12-07T02:59:22+00:00"
+    },
+    {
+      "id": "3Cyf1LVHDqs",
+      "title": "【#超級總動員】S23寶島探險趣｜✨第三十一集 精彩預告 ｜12/13(日)晚上6:00",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-07T00:00:37+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/3Cyf1LVHDqs/hqdefault.jpg",
+      "fetched_at": "2026-12-07T02:59:22+00:00"
+    },
+    {
+      "id": "2ka31BLiilA",
+      "title": "小公視x富邦文教新銳導演短片計畫【EP03預告】你好，朵朵｜小公視 #12/5週六晚上21:30首播",
+      "channel": "小公視",
+      "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw",
+      "published": "2026-12-06T04:00:36+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/2ka31BLiilA/hqdefault.jpg",
+      "fetched_at": "2026-12-07T02:59:22+00:00"
+    },
+    {
+      "id": "a7hg_pvzVwI",
+      "title": "小公視x富邦文教新銳導演短片計畫【EP04預告】忍術!痛痛飛走術!｜小公視 #12/5週六晚上21:30首播",
+      "channel": "小公視",
+      "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw",
+      "published": "2026-12-06T04:00:21+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/a7hg_pvzVwI/hqdefault.jpg",
+      "fetched_at": "2026-12-07T02:59:22+00:00"
+    },
     {
       "id": "2k_whW-MMvU",
       "title": "【超次元英雄 卡邦無限】第20集│中文版卡通│繁中字幕│台灣配音完整版",
