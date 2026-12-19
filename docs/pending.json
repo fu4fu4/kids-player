@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-18T01:12:57+00:00",
+  "updated": "2026-12-19T01:00:19+00:00",
   "videos": [
+    {
+      "id": "4cT6TfU8ypQ",
+      "title": "【超次元英雄 歐米加隊長】第28集│中文版卡通│繁中字幕│台灣配音完整版",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-18T16:00:30+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/4cT6TfU8ypQ/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "oRXkf7SB-_8",
+      "title": "歡迎來到MO格華茲魔法與巫術學院📜🪄｜校園家庭篇合輯｜#MOMO這一家 #歡樂谷這一家 精選｜喜劇情景劇｜#momokids",
+      "channel": "momokids親子台",
+      "channel_id": "UCbHD6HX38bufVR1pF076Z0g",
+      "published": "2026-12-18T11:00:31+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/oRXkf7SB-_8/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "a1q6j9yVyh8",
+      "title": "木木隊長🍭 糖果星球大冒險 🍬 EP17「謝謝!我們兩個會一起合作!」團結合作的泰北幼兒園出發！🪐｜小公視",
+      "channel": "小公視",
+      "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw",
+      "published": "2026-12-18T10:30:10+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/a1q6j9yVyh8/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "Svf3tpbOfWE",
+      "title": "《蚊子合唱團》《彩色棉花糖》《好朋友》《鴨子恰恰恰》《目睭》第26季 第108集｜香蕉哥哥 草莓姐姐｜金曲｜唱跳｜兒歌｜YOYO點點名",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-18T06:00:32+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Svf3tpbOfWE/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "Xcdjcggqtt0",
+      "title": "【祕密的偶像公主】 第52集│中文版卡通│繁中字幕│台灣配音完整版HD",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-18T05:00:38+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Xcdjcggqtt0/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "Nj4bJ_6Ige0",
+      "title": "😋「麻荖」台語怎麼唸？酥酥脆脆的古早味原來是這樣來的！｜ #台語點心簿 #YOYOTV",
+      "channel": "YOYOTV",
+      "channel_id": "UCiWRSesvSYmY7YOyz0tv_zQ",
+      "published": "2026-12-18T04:20:22+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/Nj4bJ_6Ige0/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
+    {
+      "id": "ZR2-hN7-3gg",
+      "title": "🌍 粉絲哭了！小猴胖奇告別大家，你也想擁有一小片羅曼望遠鏡中的宇宙嗎？｜20261218《新聞超小號》EP42",
+      "channel": "小公視",
+      "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw",
+      "published": "2026-12-18T04:00:11+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/ZR2-hN7-3gg/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
+    },
     {
       "id": "UM_dy0Vl-zk",
       "title": "搭電梯的禮儀 ─ 互相幫忙、尊重他人｜學習禮貌｜禮貌小寶貝｜親子教養｜學齡前教育｜乖寶寶養成｜#momo親子台",
@@ -20,6 +90,16 @@
       "duration": null,
       "thumbnail": "https://i.ytimg.com/vi/YXRMWYILh3A/hqdefault.jpg",
       "fetched_at": "2026-12-18T01:12:57+00:00"
+    },
+    {
+      "id": "mw1zJtJJ_iI",
+      "title": "#潘君侖 #林思宇 #澎湖縣白沙國中 #蚵殼用完去哪了？【白沙「蚵」學家】蚵產業探究×蚵殼再利用《台灣囡仔、讚！》303集 完整版｜小公視",
+      "channel": "小公視",
+      "channel_id": "UCUK0qeXwXSu_sZukMo-gwpw",
+      "published": "2026-12-17T07:19:13+00:00",
+      "duration": null,
+      "thumbnail": "https://i.ytimg.com/vi/mw1zJtJJ_iI/hqdefault.jpg",
+      "fetched_at": "2026-12-19T01:00:19+00:00"
     },
     {
       "id": "QltwcHc87vI",
